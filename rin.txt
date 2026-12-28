@@ -1,1 +1,1 @@
-rin@root store
+RIN_ROOT
